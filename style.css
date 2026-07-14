@@ -1,0 +1,492 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Athiti', sans-serif;
+}
+
+body {
+    background-color: #f5eee6; /* สีพื้นหลังครีมตามรูป */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #3e5055;
+  font-family: 'Athiti', sans-serif;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a{
+  font-family: 'Athiti', sans-serif;
+  text-decoration: none;
+}
+
+h1 b,
+h2 b,
+h3 b,
+h4 b,
+h5 b,
+h6 b{
+    font-weight:550;
+  font-family: 'Athiti', sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-height: 120vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* ข้อความบนรูปภาพ */
+.logo-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ff00ff; /* สีชมพูนีออน */
+}
+
+.brand-name {
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    display: block;
+}
+
+.song-title {
+    font-size: 5rem;
+    font-weight: bold;
+    border: 2px solid #ff00ff;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+/* แถบปุ่ม Listen Now */
+.action-bar {
+    background-color: #f5eee6;
+    width: 100%;
+    padding: 40px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.listen-btn {
+    text-decoration: none;
+    color: #e67e5d; /* สีส้มอิฐ */
+    border: 2px solid #e67e5d;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.listen-btn:hover {
+    background-color: #e67e5d;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(to bottom, #f5eee6, #f8c8c8); /* ไล่สีชมพูอ่อนด้านล่าง */
+    padding: 20px 0;
+    text-align: center;
+    color: #e67e5d;
+    font-size: 16px;
+    font-family: "Nixie One";
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    font-family: "Nixie One";
+    gap: 10px;
+    align-items: center;
+    
+}
+.footer .footer-logo {
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+    margin-right: -10px;
+}
+
+.social-links {
+    margin-top: -20px;
+    font-size: 1.2rem;
+    display: flex;
+    gap: 15px;
+}
+
+
+/* ตั้งค่าพื้นฐาน */
+body {
+    margin: 0;
+    font-family: 'Athiti', sans-serif;
+}
+
+/* Navbar (รูปที่ 2) */
+/* สไตล์เริ่มต้น: โปร่งใส */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    z-index: 100;
+    background-color: transparent; /* ทำให้โปร่งใสตอนอยู่บนสุด */
+    transition: all 0.4s ease; /* เพิ่มความนุ่มนวลเวลาเปลี่ยนสี */
+}
+
+.navbar2 {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    z-index: 100;
+    background-color: rgba(245, 238, 230, 0.95); /* ทำให้โปร่งใสตอนอยู่บนสุด */
+    transition: all 0.4s ease; /* เพิ่มความนุ่มนวลเวลาเปลี่ยนสี */
+}
+
+/* สไตล์เมื่อ Scroll ลงมา (จะถูกเพิ่มด้วย JS) */
+.navbar.scrolled {
+    background-color: rgba(245, 238, 230, 0.95); /* สีครีมตามดีไซน์เดิม */
+    padding: 15px 50px; /* ลดขนาด padding ลงเล็กน้อยให้ดู compact */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* เพิ่มเงาบางๆ */
+}
+
+/* ปรับสีปุ่ม Hamburger เมื่อเปลี่ยนพื้นหลัง (ถ้าจำเป็น) */
+.navbar.scrolled .bar {
+    background-color: #e67e5d;
+}
+.logo img {
+    height: 40px;
+}
+
+.menu-toggle {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.bar {
+    width: 30px;
+    height: 2px;
+    background-color: #e67e5d; /* สีชมพูอมส้ม */
+}
+
+/* Overlay Menu (รูปที่ 1) */
+.overlay {
+    height: 100%;
+    width: 0; /* เริ่มต้นที่ 0 เพื่อซ่อนไว้ */
+    position: fixed;
+    z-index: 200;
+    top: 0;
+    left: 0;
+    background-color: #f5eee6; /* สีพื้นหลังครีม */
+    overflow-x: hidden;
+    transition: 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay-content {
+    text-align: center;
+    width: 100%;
+}
+
+.close-btn {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    font-size: 40px;
+    background: none;
+    border: none;
+    color: #ccc;
+    cursor: pointer;
+}
+
+/* รายการเมนู */
+.menu-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.menu-links li {
+    margin: 25px 0;
+}
+
+.menu-links a {
+    text-decoration: none;
+    font-family: "Nixie One";
+    font-size: 22px;
+    color: #e67e5d;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.menu-links a:hover {
+    opacity: 0.7;
+}
+
+.arrow {
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+/* โซเชียลไอคอน */
+.social-icons {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: #e67e5d;
+    font-size: 1.2rem;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none; 
+    background-color: transparent;
+    min-width: 200px;
+    z-index: 1;
+    margin-top: 10px;
+}
+
+.dropdown-content a {
+    color: #e67e5d !important;
+    font-size: 22px !important;
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown-content a:hover {
+    letter-spacing: 1px;
+    opacity: 0.5;
+}
+
+/* คลาสสำหรับเปิดเมนู */
+.show {
+    display: block;
+}
+
+/* คลาสสำหรับหมุนลูกศรของเมนูที่กำลังเปิด */
+.rotate-arrow {
+    display: inline-block;
+    transform: rotate(180deg);
+    transition: 0.3s;
+}
+
+/* Profile Seection */
+
+.cardmember {
+  margin: 1rem;
+}
+
+.boxmemlist{
+  margin-top: 25px;
+  position: absolute;
+  font-family: 'Athiti';
+  font-size: 20px;
+  font-weight: 300;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  color: #fccdf2;
+}
+
+.nickNameMem{
+  font-family: "Nixie One";
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 15px;
+  font-weight: 900;
+  color: #da5f79;
+  letter-spacing: 1.5px;
+  text-shadow: 3px 3px 0px rgb(255, 255, 255) !important;
+}
+.NameMem{
+  font-family: 'Athiti';
+  font-size: 28px;
+  font-weight: 520;
+  color: #da5f79;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: 0.8px;
+  line-height: 120%;
+}
+
+.position{
+  font-family: 'Athiti';
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 22px;
+  font-weight: 520;
+  color: #da5f79;
+}
+.detailmem {
+  font-family: 'Athiti';
+  font-size: 18px;
+  font-weight: 500;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: 0.5px;
+  color: #da5f79;
+}
+.detailmem a {
+  font-family: 'Athiti';
+  font-size: 18px;
+  font-weight: 600;
+  font-style: normal;
+  font-stretch: normal;
+  line-height: normal;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  color: #da5f79;
+}
+.BoxdetailMem{
+  position: initial;
+  padding: 20px;
+  background: #fce8f5;
+  width: 110%;
+  border-radius: 3%;
+  /* border: 5px solid #ff8fa9; */
+}
+.selectMem{
+  cursor: default;
+}
+
+@media (max-width: 1199px) {
+  .newsboxbg{
+    display: block;
+  }
+  .hrMemrigth{
+    display: none;
+  }
+  .ClassMem{
+    margin-right: 0px;
+    margin-left: 0px;
+  }
+  .ImgMemsBox{
+    float: none;
+  }
+
+  .BoxdetailMem{
+    position: initial;
+    padding: 20px;
+    background: #fce8f5;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    border-radius: 3%;
+    /* border: 5px solid #ff8fa9; */
+  }
+  .nickNameMem{
+    text-align: center;
+  }
+}
+
+.profile-name {
+  font-family: 'Nixie One';
+  font-weight: 700;
+  text-align: center;
+  font-size: 36px;
+  color: #ff6875;
+  text-decoration: none;
+}
+
+/* News Section */
+.news-card {
+  max-width: 500%;
+  vertical-align: middle;
+  /* background-color: #f0f0f0;
+  border: 2px solid #000000; 
+  border-radius: 1rem; */
+  margin: 1rem;
+}
+
+.news-header {
+  font-size: 20px;
+  color: #313336;
+  margin-top: 7px;
+  margin-bottom: 7px;
+  font-family: 'Athiti', sans-serif;
+}
+
+.news-header a{
+  font-size: 20px;
+  color: #313336;
+  margin-top: 7px;
+  margin-bottom: 7px;
+  font-family: 'Athiti', sans-serif;
+}
+
+.news-imgcover {
+  height: auto;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.news-detail {
+  font-size: 18px;
+  font-family: 'Athiti';
+}
+
+.cardmenu {
+    margin: 0.5rem;
+}
+
+.watchnow {
+  margin: 2rem;
+  align-items: center;
+}
+
+.watchnow-vdo {
+  margin: 1rem;
+  align-items: center;
+}
+
+[data-layout*=grid] {
+  display: grid;
+  grid-template-columns: var(--grid-template-columns);
+}
+
